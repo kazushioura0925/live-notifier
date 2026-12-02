@@ -2,6 +2,9 @@
   "artists": {
     "humbreaders": {
       "seen": [
+        "https://humbreaders.com/?p=16613",
+        "https://humbreaders.com/?p=16594",
+        "https://humbreaders.com/?p=16624",
         "https://humbreaders.com/?p=16587",
         "https://humbreaders.com/?p=16542",
         "https://humbreaders.com/?p=16574",
@@ -37,8 +40,8 @@
         "http://humbreaders.com/?p=16152"
       ],
       "fail_count": 0,
-      "etag": "\"c989dd7c2b586b054ed1cb250b11d9db\"",
-      "last_modified": "Mon, 30 Nov 2026 03:45:47 GMT"
+      "etag": "\"991f71409297d93fef39745dc19f32f3\"",
+      "last_modified": "Wed, 02 Dec 2026 13:00:00 GMT"
     },
     "sleeping_rices": {
       "seen": [
@@ -54,7 +57,7 @@
         "https://sleeping-rices.com/?post_type=news&p=5820",
         "https://sleeping-rices.com/?post_type=news&p=5816"
       ],
-      "fail_count": 7,
+      "fail_count": 8,
       "etag": "W/\"8b235353c1ec99d978d4d8f9807bd5d7\"",
       "last_modified": "Tue, 24 Nov 2026 06:35:19 GMT"
     },
@@ -75,7 +78,7 @@
         "https://gooutzoo.com/?p=9614",
         "https://gooutzoo.com/?p=9584"
       ],
-      "fail_count": 7,
+      "fail_count": 8,
       "etag": "\"a2e2d254f7cf5d9a005b2501e1e26999\"",
       "last_modified": "Fri, 13 Nov 2026 09:00:35 GMT"
     }
