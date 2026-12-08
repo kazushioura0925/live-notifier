@@ -22,7 +22,9 @@
       "start": "2026-12-09T18:00:00+09:00",
       "time_known": true,
       "url": "https://humbreaders.com/2026/12/02/hmbr_usjlive/",
-      "sent": []
+      "sent": [
+        "day_before"
+      ]
     },
     {
       "id": "humbreaders|https://humbreaders.com/2026/12/02/hmbr_usjlive/|チケット受付|2026-12-23T18:00:00+09:00",
