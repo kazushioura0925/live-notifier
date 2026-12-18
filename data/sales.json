@@ -38,7 +38,9 @@
       "start": "2026-12-19T12:00:00+09:00",
       "time_known": true,
       "url": "https://humbreaders.com/2026/12/18/16653/",
-      "sent": []
+      "sent": [
+        "day_before"
+      ]
     }
   ]
 }
