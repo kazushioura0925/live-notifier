@@ -42,6 +42,36 @@
         "30min",
         "day_before"
       ]
+    },
+    {
+      "id": "zookaraderu|https://gooutzoo.com/news/10028.html|Officialチケット先行受付|2027-01-12T18:00:00+09:00",
+      "artist": "ズーカラデル",
+      "show_title": "2027年 春の全国ツアー『轟轟!サンダーロード』",
+      "label": "Officialチケット先行受付",
+      "start": "2027-01-12T18:00:00+09:00",
+      "time_known": true,
+      "url": "https://gooutzoo.com/news/10028.html",
+      "sent": []
+    },
+    {
+      "id": "zookaraderu|https://gooutzoo.com/news/10028.html|一般発売|2027-03-06T00:00:00+09:00",
+      "artist": "ズーカラデル",
+      "show_title": "2027年 春の全国ツアー『轟轟!サンダーロード』",
+      "label": "一般発売",
+      "start": "2027-03-06T00:00:00+09:00",
+      "time_known": false,
+      "url": "https://gooutzoo.com/news/10028.html",
+      "sent": []
+    },
+    {
+      "id": "zookaraderu|https://gooutzoo.com/news/10028.html|一般発売|2027-04-03T00:00:00+09:00",
+      "artist": "ズーカラデル",
+      "show_title": "2027年 春の全国ツアー『轟轟!サンダーロード』",
+      "label": "一般発売",
+      "start": "2027-04-03T00:00:00+09:00",
+      "time_known": false,
+      "url": "https://gooutzoo.com/news/10028.html",
+      "sent": []
     }
   ]
 }

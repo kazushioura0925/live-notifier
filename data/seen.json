@@ -65,12 +65,15 @@
         "https://sleeping-rices.com/?post_type=news&p=5820",
         "https://sleeping-rices.com/?post_type=news&p=5816"
       ],
-      "fail_count": 1,
+      "fail_count": 2,
       "etag": "W/\"497884ed18592f96f57ed6a812c6fc1f\"",
       "last_modified": "Tue, 15 Dec 2026 08:49:08 GMT"
     },
     "zookaraderu": {
       "seen": [
+        "https://gooutzoo.com/?p=10028",
+        "https://gooutzoo.com/?p=10069",
+        "https://gooutzoo.com/?p=10031",
         "https://gooutzoo.com/?p=9851",
         "https://gooutzoo.com/?p=9860",
         "https://gooutzoo.com/?p=9843",
@@ -87,8 +90,8 @@
         "https://gooutzoo.com/?p=9584"
       ],
       "fail_count": 0,
-      "etag": "\"d054a2222f2b1190cb51d4c965ae3c6d\"",
-      "last_modified": "Tue, 24 Nov 2026 07:32:00 GMT"
+      "etag": "\"ea3de3140044ec6f2522f620fce57e28\"",
+      "last_modified": "Sun, 20 Dec 2026 11:00:54 GMT"
     }
   }
 }
