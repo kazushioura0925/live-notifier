@@ -44,7 +44,7 @@
         "http://humbreaders.com/?p=16158",
         "http://humbreaders.com/?p=16152"
       ],
-      "fail_count": 0,
+      "fail_count": 1,
       "etag": "\"0ea9289856e18648d5432e2afeb171ef\"",
       "last_modified": null
     },
@@ -65,7 +65,7 @@
         "https://sleeping-rices.com/?post_type=news&p=5820",
         "https://sleeping-rices.com/?post_type=news&p=5816"
       ],
-      "fail_count": 2,
+      "fail_count": 0,
       "etag": "W/\"497884ed18592f96f57ed6a812c6fc1f\"",
       "last_modified": "Tue, 15 Dec 2026 08:49:08 GMT"
     },
