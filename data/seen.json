@@ -48,7 +48,7 @@
       ],
       "fail_count": 0,
       "etag": "\"1d5b993664e6b4bdf99015fc51dc4348\"",
-      "last_modified": "Tue, 22 Dec 2026 12:02:56 GMT"
+      "last_modified": null
     },
     "sleeping_rices": {
       "seen": [
@@ -68,7 +68,7 @@
         "https://sleeping-rices.com/?post_type=news&p=5820",
         "https://sleeping-rices.com/?post_type=news&p=5816"
       ],
-      "fail_count": 3,
+      "fail_count": 4,
       "etag": "W/\"5075452c28ccdbe775c52d51e00da9e9\"",
       "last_modified": "Mon, 21 Dec 2026 01:46:46 GMT"
     },
@@ -94,8 +94,8 @@
         "https://gooutzoo.com/?p=9584"
       ],
       "fail_count": 0,
-      "etag": "\"5cf4621975c4d0454e62139231e4d1e0\"",
-      "last_modified": "Tue, 22 Dec 2026 15:00:57 GMT"
+      "etag": "\"b684c894b621155bec157c40cd727f24\"",
+      "last_modified": "Wed, 23 Dec 2026 03:17:31 GMT"
     }
   }
 }
