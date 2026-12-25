@@ -48,7 +48,7 @@
       ],
       "fail_count": 0,
       "etag": "\"b4d3d55688eece6b8c4170c8fda9b59e\"",
-      "last_modified": "Thu, 24 Dec 2026 11:57:21 GMT"
+      "last_modified": null
     },
     "sleeping_rices": {
       "seen": [
@@ -68,7 +68,7 @@
         "https://sleeping-rices.com/?post_type=news&p=5820",
         "https://sleeping-rices.com/?post_type=news&p=5816"
       ],
-      "fail_count": 1,
+      "fail_count": 2,
       "etag": "W/\"5075452c28ccdbe775c52d51e00da9e9\"",
       "last_modified": "Mon, 21 Dec 2026 01:46:46 GMT"
     },
