@@ -72,7 +72,9 @@
       "start": "2026-12-28T00:00:00+09:00",
       "time_known": false,
       "url": "https://sleeping-rices.com/news/5959/",
-      "sent": []
+      "sent": [
+        "day_before"
+      ]
     },
     {
       "id": "sleeping_rices|https://sleeping-rices.com/news/5959/|チケット販売|2027-01-23T00:00:00+09:00",
