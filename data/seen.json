@@ -49,11 +49,12 @@
         "http://humbreaders.com/?p=16152"
       ],
       "fail_count": 0,
-      "etag": "\"fdae3a1adb39ffcb8305e8591d824cd7\"",
+      "etag": "\"48748068959d41bbccea0552802afaaf\"",
       "last_modified": null
     },
     "sleeping_rices": {
       "seen": [
+        "https://sleeping-rices.com/?post_type=news&p=5961",
         "https://sleeping-rices.com/?post_type=news&p=5959",
         "https://sleeping-rices.com/?post_type=news&p=5955",
         "https://sleeping-rices.com/?post_type=news&p=5944",
@@ -71,9 +72,9 @@
         "https://sleeping-rices.com/?post_type=news&p=5820",
         "https://sleeping-rices.com/?post_type=news&p=5816"
       ],
-      "fail_count": 7,
-      "etag": "W/\"068b4d77e6ed7933e59d57518f708c71\"",
-      "last_modified": "Sun, 27 Dec 2026 03:00:00 GMT"
+      "fail_count": 0,
+      "etag": "W/\"36c1f7dd3f7e7c3678cd651bf8b7250c\"",
+      "last_modified": "Mon, 28 Dec 2026 03:00:00 GMT"
     },
     "zookaraderu": {
       "seen": [

@@ -112,6 +112,56 @@
       "time_known": false,
       "url": "https://sleeping-rices.com/news/5959/",
       "sent": []
+    },
+    {
+      "id": "sleeping_rices|https://sleeping-rices.com/news/5961/|チケット販売|2027-01-23T00:00:00+09:00",
+      "artist": "リュックと添い寝ごはん",
+      "show_title": "松本ユウ 弾語りツアー「とわとわと」",
+      "label": "チケット販売",
+      "start": "2027-01-23T00:00:00+09:00",
+      "time_known": false,
+      "url": "https://sleeping-rices.com/news/5961/",
+      "sent": []
+    },
+    {
+      "id": "sleeping_rices|https://sleeping-rices.com/news/5961/|チケット販売|2027-02-06T00:00:00+09:00",
+      "artist": "リュックと添い寝ごはん",
+      "show_title": "松本ユウ 弾語りツアー「とわとわと」",
+      "label": "チケット販売",
+      "start": "2027-02-06T00:00:00+09:00",
+      "time_known": false,
+      "url": "https://sleeping-rices.com/news/5961/",
+      "sent": []
+    },
+    {
+      "id": "sleeping_rices|https://sleeping-rices.com/news/5961/|チケット販売|2027-02-12T00:00:00+09:00",
+      "artist": "リュックと添い寝ごはん",
+      "show_title": "松本ユウ 弾語りツアー「とわとわと」",
+      "label": "チケット販売",
+      "start": "2027-02-12T00:00:00+09:00",
+      "time_known": false,
+      "url": "https://sleeping-rices.com/news/5961/",
+      "sent": []
+    },
+    {
+      "id": "sleeping_rices|https://sleeping-rices.com/news/5961/|チケット販売|2027-02-27T00:00:00+09:00",
+      "artist": "リュックと添い寝ごはん",
+      "show_title": "松本ユウ 弾語りツアー「とわとわと」",
+      "label": "チケット販売",
+      "start": "2027-02-27T00:00:00+09:00",
+      "time_known": false,
+      "url": "https://sleeping-rices.com/news/5961/",
+      "sent": []
+    },
+    {
+      "id": "sleeping_rices|https://sleeping-rices.com/news/5961/|チケット販売|2027-03-05T00:00:00+09:00",
+      "artist": "リュックと添い寝ごはん",
+      "show_title": "松本ユウ 弾語りツアー「とわとわと」",
+      "label": "チケット販売",
+      "start": "2027-03-05T00:00:00+09:00",
+      "time_known": false,
+      "url": "https://sleeping-rices.com/news/5961/",
+      "sent": []
     }
   ]
 }
