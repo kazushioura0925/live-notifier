@@ -2,6 +2,7 @@
   "artists": {
     "humbreaders": {
       "seen": [
+        "https://humbreaders.com/?p=16703",
         "https://humbreaders.com/?p=16696",
         "https://humbreaders.com/?p=16689",
         "https://humbreaders.com/?p=16678",
@@ -49,7 +50,7 @@
         "http://humbreaders.com/?p=16152"
       ],
       "fail_count": 0,
-      "etag": "\"48748068959d41bbccea0552802afaaf\"",
+      "etag": "\"600bc8da29bc53dab2d1bfccf55eee28\"",
       "last_modified": null
     },
     "sleeping_rices": {
@@ -72,7 +73,7 @@
         "https://sleeping-rices.com/?post_type=news&p=5820",
         "https://sleeping-rices.com/?post_type=news&p=5816"
       ],
-      "fail_count": 1,
+      "fail_count": 2,
       "etag": "W/\"fb3f34dbec703ec129ce9b49252469d6\"",
       "last_modified": "Wed, 30 Dec 2026 12:59:21 GMT"
     },
